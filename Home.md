@@ -1,1 +1,3 @@
-Welcome to the Project18-A-Boostagram wiki!
+| J157                                                  | J196                                                    | J202                                                      | J223                                                    |
+| ----------------------------------------------------- | ------------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------- |
+| 이주현[(JuHyeon-Lee)](https://github.com/JuHyeon-Lee) | 조항래[(HangraeCho)](https://github.com/HangraeCho) | 차효준[(chahtk)](https://github.com/chahtk) | 김병국[(rlaqudrnr810)](https://github.com/rlaqudrnr810) |
