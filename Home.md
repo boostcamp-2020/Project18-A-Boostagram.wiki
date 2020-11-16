@@ -1,4 +1,4 @@
-# ![image](https://user-images.githubusercontent.com/24909656/99237295-9c931b00-283b-11eb-84c6-afdce1add8c1.png) 에이십팔
+# ![image](https://user-images.githubusercontent.com/24909656/99237771-4a062e80-283c-11eb-9787-d695a936c0d8.png) 에이십팔
 
 A-18 팀 위키입니다.....
 
