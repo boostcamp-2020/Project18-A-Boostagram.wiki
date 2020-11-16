@@ -1,4 +1,4 @@
-# 에이십팔
+# 😊 에이십팔
 
 ![image](https://user-images.githubusercontent.com/24909656/99237990-85a0f880-283c-11eb-806b-cfb6db4c11a2.png)
 
