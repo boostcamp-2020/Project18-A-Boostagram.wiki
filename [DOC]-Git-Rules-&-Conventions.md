@@ -1,28 +1,5 @@
 # Git Rules & Conventions 💻
 
-## Branches 🎋
-
-### master
-`배포 가능한 버전의 코드가 있는 브랜치`
-- 브랜치는 항상 최신의 상태이며, stable 상태로 Product에 배포되는 브랜치이다
-
-### develop
-`기능이 동작하는 상태`
-- feature 단위의 브랜치들이 merge되는 브랜치
-
-### feature
-`기능 개발을 위한 브랜치`
-- 브랜치 나오는 곳 : `develop`
-- 브랜치가 들어가는 곳 : `develop`
-- 이름 지정 : master, develop을 제외한 어떤 것이든 가능. 
-- 예: `feat/login-be`, `feat/login-fe` ...
-
-### hotfix
-`수정해야 할 부분`
-- 예: `hotfix/modify_attr`
-
-<br>
-
 ## Commit ✔️
 
 ### Commit Rules
@@ -43,6 +20,29 @@
 | chore    | 빌드 업무 수정, 패키지 추가 등       |
 | style    | css, 코딩 스타일(형식, 정렬, 주석)   |
 | update   | 위의 사항들에 포함되지 않는 변경사항들 |
+
+<br>
+
+## Branches 🎋
+
+### master
+`배포 가능한 버전의 코드가 있는 브랜치`
+- 브랜치는 항상 최신의 상태이며, stable 상태로 Product에 배포되는 브랜치이다
+
+### develop
+`기능이 동작하는 상태`
+- feature 단위의 브랜치들이 merge되는 브랜치
+
+### feature
+`기능 개발을 위한 브랜치`
+- 브랜치 나오는 곳 : `develop`
+- 브랜치가 들어가는 곳 : `develop`
+- 이름 지정 : master, develop을 제외한 어떤 것이든 가능. 
+- 예: `feat/login-be`, `feat/login-fe` ...
+
+### hotfix
+`수정해야 할 부분`
+- 예: `hotfix/modify_attr`
 
 <br>
 
