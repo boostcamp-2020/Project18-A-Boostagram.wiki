@@ -8,4 +8,6 @@
 
 #### 📜 [Ground Rules](https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDOC%5D-Ground-Rules)
 
+#### [Git Rules & Conventions](https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDOC%5D-Git-Rules-&-Conventions)
+
 #### ✔️ [BackLogs](https://docs.google.com/spreadsheets/d/15O-2NQgtqmfcATbLqEy_oQ1J8dRkiVNf-vBUWoh0N4c/edit?ts=5fb23afd#gid=0)
