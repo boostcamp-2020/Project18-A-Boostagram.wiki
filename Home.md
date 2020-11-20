@@ -12,4 +12,4 @@
 
 #### ✔️ [BackLogs](https://docs.google.com/spreadsheets/d/15O-2NQgtqmfcATbLqEy_oQ1J8dRkiVNf-vBUWoh0N4c/edit?ts=5fb23afd#gid=0)
 
-#### 🧑‍🤝‍🧑 [Meeting Notes](https://www.notion.so/cd9a00ba2e4549478393c430da730984?v=3b710ca241aa486c8ca304455e439760) (스크럼 / 주간 스프린트 계획 / 주간 회고 / 피어세션)
+#### 🧑‍🤝‍🧑 [Meeting Notes](https://www.notion.so/cd9a00ba2e4549478393c430da730984?v=3b710ca241aa486c8ca304455e439760)
