@@ -2,9 +2,9 @@
 
 ![image](https://user-images.githubusercontent.com/24909656/99237990-85a0f880-283c-11eb-806b-cfb6db4c11a2.png)
 
-| J157                                                  | J196                                                    | J202                                                      | J223                                                    |
+| J157                                                  | J202                                                      | J223                                                    |
 | ----------------------------------------------------- | ------------------------------------------------------- | --------------------------------------------------------- | ------------------------------------------------------- |
-| 이주현[(JuHyeon-Lee)](https://github.com/JuHyeon-Lee) | 조항래[(HangraeCho)](https://github.com/HangraeCho) | 차효준[(chahtk)](https://github.com/chahtk) | 김병국[(rlaqudrnr810)](https://github.com/rlaqudrnr810) |
+| 이주현[(JuHyeon-Lee)](https://github.com/JuHyeon-Lee) | 차효준[(chahtk)](https://github.com/chahtk) | 김병국[(rlaqudrnr810)](https://github.com/rlaqudrnr810) |
 
 #### 📜 [Ground Rules](https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDOC%5D-Ground-Rules)
 
