@@ -17,27 +17,27 @@
     	_ID: "507f1f77bcf86cd799439011",
     	author: {
     	    _ID: "507f1f77bcf86cd799439011",
-    	    username: "JuHyeon-Lee",
-    	    profile_img: "https://......"
+    	    userName: "JuHyeon-Lee",
+    	    profileImg: "https://......"
     	},
     	createdAt: "2020-11-23T09:00:00.000Z",
     	updatedAt: "2020-11-23T09:00:00.000Z",
         like: ["507f...", "507f...", ...],
     	content: "TIL",
     	location: "Seoul, Korea",
-    	imgUrl: [url1, url2, ...],
+    	feedImg: [url1, url2, ...],
     	comments:[
         	{
     		    commentId: "507f1f77bcf86cd799439011", // 추후 논의
     		    author: {
     		        _ID: "507f1f77bcf86cd799439011",
     		        username: "HyoJoon Cha", 
-    		        profile_img: "https://......"
+    		        profileImg: "https://......"
     		    },
     		    like: ["507f...", "507f...", ...],
-                content: "Wow!",
-    		    created_at: "2020-11-23T09:00:00.000Z",
-    		    updated_at: "2020-11-23T09:00:00.000Z",
+                    content: "Wow!",
+    		    createdAt: "2020-11-23T09:00:00.000Z",
+    		    updatedAt: "2020-11-23T09:00:00.000Z",
     		    comments: [comment1, comment2, ...]
     		}, 
             { 
@@ -64,27 +64,27 @@
     	_ID: "507f1f77bcf86cd799439011",
     	author: {
     	    _ID: "507f1f77bcf86cd799439011",
-    	    username: "JuHyeon-Lee",
-    	    profile_img: "https://......"
+    	    userName: "JuHyeon-Lee",
+    	    profileImg: "https://......"
     	},
     	createdAt: "2020-11-23T09:00:00.000Z",
     	updatedAt: "2020-11-23T09:00:00.000Z",
         like: ["507f...", "507f...", ...],
     	content: "TIL",
     	location: "Seoul, Korea",
-    	imgUrl: [url1, url2, ...],
+    	feedImg: [url1, url2, ...],
     	comments:[
         	{
     		    commentId: "507f1f77bcf86cd799439011", // 추후 논의
     		    author: {
     		        _ID: "507f1f77bcf86cd799439011",
     		        username: "HyoJoon Cha", 
-    		        profile_img: "https://......"
+    		        profileImg: "https://......"
     		    },
     		    like: ["507f...", "507f...", ...],
-                content: "Wow!",
-    		    created_at: "2020-11-23T09:00:00.000Z",
-    		    updated_at: "2020-11-23T09:00:00.000Z",
+                    content: "Wow!",
+    		    createdAt: "2020-11-23T09:00:00.000Z",
+    		    updatedAt: "2020-11-23T09:00:00.000Z",
     		    comments: [comment1, comment2, ...]
     		}, 
             { 
@@ -116,27 +116,27 @@
     	_ID: "507f1f77bcf86cd799439011",
     	author: {
     	    _ID: "507f1f77bcf86cd799439011",
-    	    username: "JuHyeon-Lee",
-    	    profile_img: "https://......"
+    	    userName: "JuHyeon-Lee",
+    	    profileImg: "https://......"
     	},
     	createdAt: "2020-11-23T09:00:00.000Z",
     	updatedAt: "2020-11-23T09:00:00.000Z",
         like: ["507f...", "507f...", ...],
     	content: "TIL",
     	location: "Seoul, Korea",
-    	imgUrl: [url1, url2, ...],
+    	feedImg: [url1, url2, ...],
     	comments:[
         	{
     		    commentId: "507f1f77bcf86cd799439011", // 추후 논의
     		    author: {
     		        _ID: "507f1f77bcf86cd799439011",
     		        username: "HyoJoon Cha", 
-    		        profile_img: "https://......"
+    		        profileImg: "https://......"
     		    },
     		    like: ["507f...", "507f...", ...],
-                content: "Wow!",
-    		    created_at: "2020-11-23T09:00:00.000Z",
-    		    updated_at: "2020-11-23T09:00:00.000Z",
+                    content: "Wow!",
+    		    createdAt: "2020-11-23T09:00:00.000Z",
+    		    updatedAt: "2020-11-23T09:00:00.000Z",
     		    comments: [comment1, comment2, ...]
     		}, 
             { 
