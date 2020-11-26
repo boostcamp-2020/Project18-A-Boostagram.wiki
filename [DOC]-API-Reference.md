@@ -158,18 +158,18 @@
 
 | Key         | Container | DataType | Detail    |
 | ----------- | --------- | -------- | --------- |
-| `img_url`   | BODY      | String   | url       |
+| `feedImg`   | BODY      | String   | url       |
 | `content`   | BODY      | String   | text      |
 | `location`  | BODY      | String   | location  |
-| `tag`       | BODY      | Integer  | user tag  |
-| `author_id` | BODY      | String   | author id |
+| `tag`       | BODY      | String  | user tag  |
+| `author` | BODY      | String   | author id |
 
 - **Response**
 
 ```json=
-{
-    message: "success"
-}
+잘못된 요청: 200
+성공: 201
+실퍠: 400
 ```
 
 ### POST /feed/like
