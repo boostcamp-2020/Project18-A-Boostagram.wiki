@@ -20,8 +20,8 @@
     	    username: "JuHyeon-Lee",
     	    profile_img: "https://......"
     	},
-    	created_at: "2020-11-23T09:00:00.000Z",
-    	updated_at: "2020-11-23T09:00:00.000Z",
+    	createdAt: "2020-11-23T09:00:00.000Z",
+    	updatedAt: "2020-11-23T09:00:00.000Z",
         like: ["507f...", "507f...", ...],
     	content: "TIL",
     	location: "Seoul, Korea",
@@ -67,8 +67,8 @@
     	    username: "JuHyeon-Lee",
     	    profile_img: "https://......"
     	},
-    	created_at: "2020-11-23T09:00:00.000Z",
-    	updated_at: "2020-11-23T09:00:00.000Z",
+    	createdAt: "2020-11-23T09:00:00.000Z",
+    	updatedAt: "2020-11-23T09:00:00.000Z",
         like: ["507f...", "507f...", ...],
     	content: "TIL",
     	location: "Seoul, Korea",
@@ -119,8 +119,8 @@
     	    username: "JuHyeon-Lee",
     	    profile_img: "https://......"
     	},
-    	created_at: "2020-11-23T09:00:00.000Z",
-    	updated_at: "2020-11-23T09:00:00.000Z",
+    	createdAt: "2020-11-23T09:00:00.000Z",
+    	updatedAt: "2020-11-23T09:00:00.000Z",
         like: ["507f...", "507f...", ...],
     	content: "TIL",
     	location: "Seoul, Korea",
