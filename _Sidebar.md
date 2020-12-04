@@ -27,11 +27,11 @@
         <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W2---Day-3'>W2 Day3</li>
         <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W2---Day-4'>W2 Day4</li>
         <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W2---Day-5'>W2 Day5</li>
-        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W1---Day-2'>W1 Day1</li>
-        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W2---Day-2'>W2 Day2</li>
-        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W3---Day-2'>W3 Day3</li>
-        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W4---Day-2'>W4 Day4</li>
-        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W5---Day-2'>W5 Day5</li>
+        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W3---Day-1'>W3 Day1</li>
+        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W3---Day-2'>W3 Day2</li>
+        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W3---Day-3'>W3 Day3</li>
+        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W3---Day-4'>W3 Day4</li>
+        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BDAILY-SCRUM%5D-W3---Day-5'>W3 Day5</li>
       </ul>
     </p>
   </details>
