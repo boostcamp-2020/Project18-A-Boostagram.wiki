@@ -64,6 +64,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BWEEKLY-REVIEW%5D-Week-1'>Week 1</li>
         <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BWEEKLY-REVIEW%5D-Week-2'>Week 2</li>
         <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BWEEKLY-REVIEW%5D-Week-3'>Week 3</li>
+        <li><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki/%5BWEEKLY-REVIEW%5D-Week-4'>Week 4</li>
       </ul>
     </p>
   </details>
