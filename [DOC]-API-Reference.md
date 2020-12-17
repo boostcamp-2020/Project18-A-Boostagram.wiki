@@ -60,7 +60,7 @@
 
 - **Required**
 
-    [Untitled](https://www.notion.so/1407fe28ed434464921bc0964d682ed6)
+![image](https://user-images.githubusercontent.com/39620410/102463187-1feb9a80-408e-11eb-8335-71e29d6faac1.png)
 
 - **Response**
     - 실패: 서버 에러(500)
@@ -114,7 +114,8 @@
 
 - **Required**
 
-[Untitled](https://www.notion.so/ff0e9bd54c9b434ebedc62f3d48dda2f)
+![image](https://user-images.githubusercontent.com/39620410/102463268-3c87d280-408e-11eb-98c3-5bbd13855d89.png)
+
 
 - **Response**
 
@@ -129,7 +130,8 @@
 
 - **Required**
 
-[Untitled](https://www.notion.so/800c456f3f9b431a8d9b7e93e5ecdf83)
+![image](https://user-images.githubusercontent.com/39620410/102463336-52959300-408e-11eb-97c0-5de57299dd6b.png)
+
 
 - **Response**
 
@@ -148,7 +150,8 @@
 
 - **Required**
 
-[Untitled](https://www.notion.so/e6bebb82609c409a891f7b40286bd120)
+![image](https://user-images.githubusercontent.com/39620410/102463450-72c55200-408e-11eb-8913-c898cf6c0510.png)
+
 
 - **Response**
 
@@ -165,7 +168,8 @@
 
 - **Required**
 
-[Untitled](https://www.notion.so/806d5b3954984b3aa8b636516e4d312c)
+![image](https://user-images.githubusercontent.com/39620410/102463501-896ba900-408e-11eb-828b-df66dde637eb.png)
+
 
 - **Response**
     - 성공: 200
@@ -242,7 +246,7 @@ feeds
 
 - **Required**
 
-[Untitled](https://www.notion.so/90791f7e52e24b1fae94dba59d60eb02)
+![image](https://user-images.githubusercontent.com/39620410/102463595-a6a07780-408e-11eb-8f38-7ce3afae5157.png)
 
 - **Response**
 
@@ -259,7 +263,7 @@ feeds
 
 - **Required**
 
-[Untitled](https://www.notion.so/49808ccb586b4878886f33a09c0e7e8d)
+![image](https://user-images.githubusercontent.com/39620410/102463653-b91ab100-408e-11eb-9d12-8cead92d3390.png)
 
 - **Response**
 
@@ -288,7 +292,7 @@ feeds
 
 - **Required**
 
-[Untitled](https://www.notion.so/b2920dda43134da9b60d39f541c086fe)
+![image](https://user-images.githubusercontent.com/39620410/102463731-d8194300-408e-11eb-84b9-c5c845488984.png)
 
 - **Response**
 
