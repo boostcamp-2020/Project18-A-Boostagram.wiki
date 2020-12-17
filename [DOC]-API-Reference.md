@@ -5,7 +5,8 @@
 
 - **Required**
 
-[Untitled](https://www.notion.so/34323cc8acb542be84dd479553ad44f3)
+![image](https://user-images.githubusercontent.com/39620410/102463037-e9ae1b00-408d-11eb-9938-85b8c64b6ce1.png)
+
 
 - **Response**
     - 실패: userId 없음(400), 서버 에러(500)
